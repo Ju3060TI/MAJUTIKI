@@ -1,6 +1,6 @@
 # MaJuTiKi & Custom Engine
 
-**Zero-GC C# 14 / .NET 10 · Vulkan 1.3 · Data-Driven Cube-Sphere Voxel Sandbox**
+**Zero-GC C# 14 / .NET 10 · Vulkan 1.3 · Data-Driven Voxel Game**
 
 > **[English](#-english)** | **[Deutsch](#-deutsch)**
 
